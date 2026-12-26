@@ -8,8 +8,8 @@ Also for a game downgraded to 1.0.8.0. Without it the game makes every car look 
 | Game version | |
 | --- | --- |
 | 1.0.8.0 | [v1.0.0](https://github.com/fromthemoonx/GTA4KeepDents/releases/tag/v1.0.0-gta-1.0.8.0) |
-| 1.2.0.59, the one Steam installs today | No release yet: this build still has to be tested in the game |
-| 1.0.7.0 and 1.0.4.0 | Not needed: these keep their dents by default |
+| 1.2.0.59, the one Steam installs today | No release yet |
+| 1.0.7.0 | Not needed: it keeps its dents by default |
 
 To check yours, right-click `GTAIV.exe` > Properties > Details > File version. On a version it does not recognise, the plugin
 stays off.
