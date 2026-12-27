@@ -21,7 +21,7 @@ To uninstall, delete the `GTA4KeepDents` files from the game's `plugins` folder.
 
 ## How it works
 
-The game keeps dents in 16 textures, one per dented car. When the graphics device is lost, it deletes them and later
+The game keeps dents in 16 textures, one per dented car. When the graphics device is lost (aka the user tabs out), it deletes them and later
 makes blank ones. The plugin keeps a copy of each and puts it back on its car after the reset.
 
 The game itself shows dents on at most 16 cars at once. The plugin does not change that.
