@@ -1,25 +1,27 @@
 # GTA4KeepDents
 
 Keeps the dents on cars when you alt-tab out of **GTA IV: The Complete Edition** in fullscreen.
-Also for a game downgraded to 1.0.8.0. Without it the game makes every car look repaired, although its engine stays damaged.
+Without it, every car looks repaired when you come back, although its engine is still damaged.
+
+There are no settings and no keys: install it and play.
 
 ## Install
 
-| Game version | |
-| --- | --- |
-| 1.2.0.59, the one Steam installs today | [v1.0.0](https://github.com/fromthemoonx/GTA4KeepDents/releases/tag/v1.0.0) |
-| 1.0.8.0 | [v1.0.0](https://github.com/fromthemoonx/GTA4KeepDents/releases/tag/v1.0.0) |
-| 1.0.7.0 | Not needed: it keeps its dents by default |
+Works on game versions **1.2.0.59** (the one Steam installs today) and **1.0.8.0**.
+Version 1.0.7.0 does not need it: the game already keeps the dents there.
 
-To check yours, right-click `GTAIV.exe` > Properties > Details > File version. On a version it does not recognise, the plugin
-stays off.
+To check yours, right-click `GTAIV.exe` > Properties > Details > File version.
 
 1. Install an ASI loader, such as [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
-   [FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix) already includes it.
-2. Download the zip and extract it into the folder that has `GTAIV.exe`.
+   Skip this if you have [FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix), which already includes it.
+2. Download the zip from [Releases](https://github.com/fromthemoonx/GTA4KeepDents/releases/latest).
+3. Extract it into the folder that has `GTAIV.exe`.
 
-To uninstall, delete the `GTA4KeepDents` files from `plugins`. There are no settings.
-If something does not work, look at `GTA4KeepDents.log` in the same folder.
+To uninstall, delete the `GTA4KeepDents` files from the game's `plugins` folder.
+
+## If it does not work
+
+Look at `GTA4KeepDents.log` in the `plugins` folder. On a game version it does not recognise, the plugin stays off.
 
 ## How it works
 
