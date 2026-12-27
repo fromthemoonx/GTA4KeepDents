@@ -1,7 +1,7 @@
 # GTA4KeepDents
 
 Keeps the dents on cars when you alt-tab out of **GTA IV: The Complete Edition** in fullscreen.
-Without it, every car looks repaired when you come back, although its engine is still damaged.
+Without it, every car looks repaired when you tab back, although its engine is still damaged.
 
 There are no settings and no keys: install it and play.
 
@@ -19,16 +19,16 @@ To check yours, right-click `GTAIV.exe` > Properties > Details > File version.
 
 To uninstall, delete the `GTA4KeepDents` files from the game's `plugins` folder.
 
-## If it does not work
-
-Look at `GTA4KeepDents.log` in the `plugins` folder. On a game version it does not recognise, the plugin stays off.
-
 ## How it works
 
 The game keeps dents in 16 textures, one per dented car. When the graphics device is lost, it deletes them and later
 makes blank ones. The plugin keeps a copy of each and puts it back on its car after the reset.
 
 The game itself shows dents on at most 16 cars at once. The plugin does not change that.
+
+## If it does not work
+
+Look at `GTA4KeepDents.log` in the `plugins` folder and share it. On a game version it does not recognise, the plugin stays off.
 
 ## Credits
 
