@@ -194,8 +194,10 @@ void Unlock(Slot& slot)
 // Replaces the game's own unlock, which comes right after it has written to a slot.
 void __stdcall OnUnlock(Slot* slot)
 {
-    if (slot->bits)
-        memcpy(g_copies[slot - g_slots], slot->bits, kBytes);
+    // Another mod can move the slots and add more of them. It then keeps the dents itself, so those are not copied.
+    auto offset = reinterpret_cast<uintptr_t>(slot) - reinterpret_cast<uintptr_t>(g_slots);
+    if (slot->bits && offset < kSlots * sizeof(Slot))
+        memcpy(g_copies[offset / sizeof(Slot)], slot->bits, kBytes);
     Unlock(*slot);
 }
 
@@ -228,7 +230,7 @@ void __cdecl OnDeviceReset()
     {
         Deformation* owner = g_kept[i].owner;
         Slot& slot = g_slots[i];
-        if (!owner)
+        if (!owner || slot.owner == owner) // nothing to give back, or the car never lost its slot
             continue;
         ++kept;
         Shader* shader = ShaderOf(owner);
